@@ -1,41 +1,57 @@
+![Ilustración en pixel art: una desarrolladora programa frente a la ría de Vigo al anochecer, con sus dos gatos](assets/cabecera.png)
+
 # Hola, soy María 👋
 
-Soy **desarrolladora full-stack**, titulada en Desarrollo de Aplicaciones Multiplataforma, con una formación previa poco habitual en este mundo: soy licenciada en Psicología y tengo un Máster en Gerontología Clínica. Esa mezcla de fondo humano y técnico es lo que da sentido a lo que construyo: aplicaciones pensadas para las personas que las van a usar.
+Soy **desarrolladora full-stack** en Vigo. Antes de programar me licencié en Psicología e hice un Máster en Gerontología Clínica, y eso se nota en lo que construyo: aplicaciones pensadas para las personas que las van a usar.
 
-Desarrollo aplicaciones completas, de la interfaz a la API y la base de datos: Vue y React en el frontend, Node.js y Python en el backend, y bases de datos relacionales como MariaDB y MySQL. Cuido especialmente la accesibilidad y la experiencia de uso. Hice las prácticas en **Serenia Solutions**, donde participé en el desarrollo de un asistente conversacional para personas mayores con Vue y Python.
-
----
-
-## 🛠️ Tecnologías con las que trabajo
-
-- **Frontend:** Vue 3 (Options y Composition API) · React · Pinia · Vue Router · Vite · Axios · HTML · CSS · JavaScript
-- **Backend:** Node.js · Express · Python · Django · Java · Spring Boot · APIs REST · JWT
-- **Bases de datos:** MariaDB · MySQL · PostgreSQL · MongoDB · Sequelize
-- **Móvil y escritorio:** Kotlin · Android Studio · Capacitor · JavaFX
-- **Videojuegos:** Unity · C#
-- **Otras librerías:** Puppeteer · Nodemailer · node-cron · ApexCharts · pytest
-- **Herramientas:** Git · GitHub · GitLab · Postman · Swagger/OpenAPI · DBeaver · VS Code · Figma · draw.io
-
----
+Trabajo con aplicaciones web completas y con software industrial en planta. Ahora estoy cursando la especialización en **Inteligencia Artificial y Big Data**.
 
 ## 🚀 Proyectos
 
-| Proyecto | Descripción | Stack |
+| Proyecto | Qué es | Stack |
 |---|---|---|
-| 🧠 [StimulApp](https://github.com/mariarodriguezgarcia89/stimulApp) | App web de estimulación cognitiva para personas mayores, con estadísticas, alertas automáticas al cuidador e informes mensuales en PDF. TFC de 2º DAM. | Vue 3 · Node.js · Express · MariaDB |
-| ✈️ [viAppxiños](https://github.com/mariarodriguezgarcia89/viappxinhos) | App web para organizar viajes en grupo: itinerario, alojamiento y lista de equipaje compartidos. *En desarrollo.* | React · Node.js · PostgreSQL |
-| 🦊 [Spirit Fox](https://github.com/mariarodriguezgarcia89/spirit-fox-game) | Juego de plataformas 2D con enemigos con IA, puntuación y temporizador. Proyecto integrador de 2º DAM. | Unity · C# |
-| 🏙️ [CityGuard](https://github.com/mariarodriguezgarcia89/CityGuard) | App Android para registrar y gestionar incidencias urbanas. | Kotlin · Android Studio |
-| 🐄 [GRANJA](https://github.com/mariarodriguezgarcia89/GRANJA) | Minijuego de gestión de recursos hecho en equipo para practicar el patrón MVC. | Java · JavaFX · MySQL |
+| 🔧 **[Taller Buga](https://github.com/mariarodriguezgarcia89/taller-buga)** | Gestión de un taller mecánico: clientes, vehículos, presupuestos y facturas con descuentos de aseguradoras. | Django · PostgreSQL · Bootstrap · pytest |
+| 🧠 **[StimulApp](https://github.com/mariarodriguezgarcia89/stimulApp)** | Estimulación cognitiva para personas mayores, con estadísticas, alertas al cuidador e informes en PDF. Mi TFC de DAM. | Vue 3 · Node.js · Express · MariaDB |
+| ✈️ **[viAppxiños](https://github.com/mariarodriguezgarcia89/viappxinhos)** | Organización de viajes en grupo: itinerario, alojamiento y equipaje compartidos. *En desarrollo.* | React · Node.js · Express · PostgreSQL |
 
-> StimulApp nace de mi experiencia en gerontología y del convencimiento de que la tecnología puede mejorar de verdad la calidad de vida en la vejez, si se diseña pensando en quién la va a usar.
+**También:** [Spirit Fox](https://github.com/mariarodriguezgarcia89/spirit-fox-game), un plataformas 2D en Unity · [CityGuard](https://github.com/mariarodriguezgarcia89/CityGuard), una app Android de incidencias urbanas en Kotlin · [GRANJA](https://github.com/mariarodriguezgarcia89/GRANJA), un minijuego en equipo con JavaFX
 
----
+## 💼 Experiencia
+
+### Disoltec · Desarrolladora full-stack
+*Vigo · desde octubre de 2026*
+
+Desarrollo y soporte para Ilunion en la planta de Stellantis Vigo. Me encargo de las aplicaciones que usan los operarios en los puestos de montaje para registrar y comprobar las piezas, hechas en C#/.NET y Access sobre SQL Server.
+
+- **Grabación en los puestos.** Diseñé un sistema que graba el montaje solo mientras hay un trabajo en curso, para poder revisar después cualquier error. Combina las aplicaciones de planta con Python y OpenCV, y hoy funciona en más de veinte puestos.
+- **Menos errores en el montaje.** Analizo los datos de producción para ver dónde se repiten los fallos y añado a las aplicaciones avisos que ayudan al operario a corregirlos en el momento.
+- **Trazabilidad.** Trabajo con PDAs, lectores y etiquetas Zebra para saber qué pieza se ha montado y dónde.
+- **Puesta en marcha y soporte.** Instalo los cambios durante las paradas de línea, resuelvo incidencias con los usuarios y automatizo tareas de mantenimiento con PowerShell.
+
+### Serenia Solutions · Prácticas de desarrollo full-stack
+*Vigo · marzo – junio de 2026*
+
+Startup que desarrolla un asistente conversacional con IA para personas mayores, donde pude unir la programación con mi experiencia en gerontología.
+
+- **Backend.** Desarrollé endpoints REST y modelos de base de datos en Python con Flask, entre ellos la gestión de usuarios, las fotos de perfil y el sistema de recordatorios.
+- **Panel de administración.** Trabajé en la interfaz con Vue 3.
+- **Asistente.** Probé las respuestas de la IA y ayudé a ajustarlas.
+- **Equipo.** Documenté la API con Swagger/OpenAPI y trabajé con Scrum, Kanban y Git.
+
+## 🛠️ Tecnologías
+
+- **Frontend:** Vue 3 · React · JavaScript · HTML · CSS · Bootstrap
+- **Backend:** Node.js · Express · Python · Django · Flask · C#/.NET · Java · Spring Boot
+- **Bases de datos:** SQL Server · PostgreSQL · MariaDB · MySQL · MongoDB · SQLite
+- **Móvil y escritorio:** Kotlin · Capacitor · JavaFX · Unity
+- **Automatización y visión:** PowerShell · VBA · OpenCV
+- **Herramientas:** Git · Postman · Swagger/OpenAPI · Figma
+- **Aprendiendo:** aprendizaje automático · NumPy · Hadoop/HDFS
 
 ## 🎓 Formación
 
-- **Curso de especialización en Inteligencia Artificial y Big Data** · FP a distancia, Xunta de Galicia · *en curso*
-- **Técnica Superior en Desarrollo de Aplicaciones Multiplataforma (DAM)** · Nortempo Formación · 2026
+- **Especialización en Inteligencia Artificial y Big Data** · IES de Teis · *en curso*
+- **Técnica Superior en Desarrollo de Aplicaciones Multiplataforma** · Nortempo Formación · 2026 · *Matrícula de Honor*
 - **Máster en Gerontología Clínica** · Universidade da Coruña · 2017
 - **Licenciatura en Psicología** · Universidade de Santiago de Compostela · 2012
 
@@ -43,22 +59,7 @@ Desarrollo aplicaciones completas, de la interfaz a la API y la base de datos: V
 
 **Idiomas:** español y gallego (nativos) · portugués e inglés (B1-B2)
 
----
-
-## 🔭 Ahora mismo
-
-- 📚 Cursando la especialización en **Inteligencia Artificial y Big Data**.
-- ⚛️ Aprendiendo React y aplicándolo en **[viAppxiños](https://github.com/mariarodriguezgarcia89/viappxinhos)**, que quiero llevar de principio a fin hasta producción.
-
----
-
 ## 📫 Contacto
-
-¿Tienes algún proyecto interesante o quieres hablar sobre desarrollo y accesibilidad? Encantada de conectar.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mariarodriguezdev)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:rodriguezgarciamaria89@gmail.com)
-
----
-
-<sub>Construyendo tecnología con propósito · Galicia, España</sub>
