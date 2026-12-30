@@ -12,7 +12,7 @@ Trabajo con aplicaciones web completas y con software industrial en planta. Ahor
 |---|---|---|
 | 🔧 **[Taller Buga](https://github.com/mariarodriguezgarcia89/taller-buga)** | Gestión de un taller mecánico: clientes, vehículos, presupuestos y facturas con descuentos de aseguradoras. | Django · PostgreSQL · Bootstrap · pytest |
 | 🧠 **[StimulApp](https://github.com/mariarodriguezgarcia89/stimulapp)** | Estimulación cognitiva para personas mayores: una sesión diaria de juegos accesibles, estadísticas, alertas al cuidador e informes en PDF. Mi TFC de DAM. | Vue 3 · Node.js · Express · MariaDB |
-| ✈️ **[viAppxiños](https://github.com/mariarodriguezgarcia89/viappxinhos)** | Viajes en grupo desde el móvil: itinerario, mapa, reservas que se leen del PDF, gastos y personajes en pixel art. *En desarrollo.* | React · Node.js · Express · PostgreSQL |
+| ✈️ **[viAppxiños](https://github.com/mariarodriguezgarcia89/viappxinhos)** | Viajes en grupo desde el móvil: itinerario, mapa, reservas que se leen del PDF, gastos y personajes en pixel art. También sin conexión. [Ver la app](https://viappxinhos.vercel.app). | React · Node.js · Express · PostgreSQL |
 
 **También:** [Spirit Fox](https://github.com/mariarodriguezgarcia89/spirit-fox-game), un plataformas 2D en Unity · [CityGuard](https://github.com/mariarodriguezgarcia89/city-guard), una app Android de incidencias urbanas en Kotlin · [Granja](https://github.com/mariarodriguezgarcia89/granja), un minijuego en equipo con JavaFX
 
