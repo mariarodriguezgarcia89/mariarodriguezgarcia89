@@ -11,8 +11,8 @@ Trabajo con aplicaciones web completas y con software industrial en planta. Ahor
 | Proyecto | Qué es | Stack |
 |---|---|---|
 | 🔧 **[Taller Buga](https://github.com/mariarodriguezgarcia89/taller-buga)** | Gestión de un taller mecánico: clientes, vehículos, presupuestos y facturas con descuentos de aseguradoras. | Django · PostgreSQL · Bootstrap · pytest |
-| 🧠 **[StimulApp](https://github.com/mariarodriguezgarcia89/stimulApp)** | Estimulación cognitiva para personas mayores, con estadísticas, alertas al cuidador e informes en PDF. Mi TFC de DAM. | Vue 3 · Node.js · Express · MariaDB |
-| ✈️ **[viAppxiños](https://github.com/mariarodriguezgarcia89/viappxinhos)** | Organización de viajes en grupo: itinerario, alojamiento y equipaje compartidos. *En desarrollo.* | React · Node.js · Express · PostgreSQL |
+| 🧠 **[StimulApp](https://github.com/mariarodriguezgarcia89/stimulApp)** | Estimulación cognitiva para personas mayores: una sesión diaria de juegos accesibles, estadísticas, alertas al cuidador e informes en PDF. Mi TFC de DAM. | Vue 3 · Node.js · Express · MariaDB |
+| ✈️ **[viAppxiños](https://github.com/mariarodriguezgarcia89/viappxinhos)** | Viajes en grupo desde el móvil: itinerario, mapa, reservas que se leen del PDF, gastos y personajes en pixel art. *En desarrollo.* | React · Node.js · Express · PostgreSQL |
 
 **También:** [Spirit Fox](https://github.com/mariarodriguezgarcia89/spirit-fox-game), un plataformas 2D en Unity · [CityGuard](https://github.com/mariarodriguezgarcia89/CityGuard), una app Android de incidencias urbanas en Kotlin · [GRANJA](https://github.com/mariarodriguezgarcia89/GRANJA), un minijuego en equipo con JavaFX
 
@@ -43,7 +43,7 @@ Startup que desarrolla un asistente conversacional con IA para personas mayores,
 - **Frontend:** Vue 3 · React · JavaScript · HTML · CSS · Bootstrap
 - **Backend:** Node.js · Express · Python · Django · Flask · C#/.NET · Java · Spring Boot
 - **Bases de datos:** SQL Server · PostgreSQL · MariaDB · MySQL · MongoDB · SQLite
-- **Móvil y escritorio:** Kotlin · Capacitor · JavaFX · Unity
+- **Móvil y escritorio:** React Native · Expo · Kotlin · Capacitor · JavaFX · Unity
 - **Automatización y visión:** PowerShell · VBA · OpenCV
 - **Herramientas:** Git · Postman · Swagger/OpenAPI · Figma
 - **Aprendiendo:** aprendizaje automático · NumPy · Hadoop/HDFS
